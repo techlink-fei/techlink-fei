@@ -17,14 +17,13 @@ I’m an embodied AI and robotics hardware developer working on **Real2Sim2Real*
 [13774364367@163.com](mailto:13774364367@163.com)
 
 
-## Internships
+## 💼 Internships
 
 - **PrimeBOT** — 3D Vision Algorithms and Simulation Engineer
 - **ViTai Robotics** — Algorithm Engineering Intern, R&D Department
-- **Tencent Cloud** — AI Intern
-- **Shanghai Data Research Institute** — Intern
+- **Tencent Cloud** — AI Intern · **Shanghai Data Research Institute** — Intern
 
-## Hackathons and Competitions
+## 🏆 Hackathons and competitions
 
 - **Judge** at the inaugural Robbyant Embodied Foundation Model Challenge
 - **Second Prize** at the D-Robotics Hackathon
