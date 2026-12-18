@@ -21,7 +21,7 @@ I’m an embodied AI and robotics hardware developer working on **Real2Sim2Real*
 
 - **PrimeBOT** — 3D Vision Algorithms and Simulation Engineer
 - **ViTai Robotics** — Algorithm Engineering Intern, R&D Department
-- **Tencent Cloud** — AI Intern · **Shanghai Data Research Institute** — Intern
+- **Tencent Cloud** — AI Intern; **Shanghai Data Research Institute** — Intern
 
 ## 🏆 Hackathons and competitions
 
